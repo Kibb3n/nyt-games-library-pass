@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>NYT Games Library Pass</title>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+  body { margin: 16px; max-width: 520px; }
+  h1 { font-size: 1.1rem; margin: 0 0 12px; }
+  label { display: block; margin: 12px 0 2px; font-weight: 600; }
+  label input { margin-right: 8px; }
+  p.hint { margin: 0 0 0 26px; font-size: .85rem; opacity: .75; }
+  #saved { margin-top: 16px; font-size: .85rem; opacity: 0; transition: opacity .2s; }
+  #saved.show { opacity: .8; }
+</style>
+</head>
+<body>
+  <h1>NYT Games Library Pass</h1>
+
+  <label><input type="checkbox" id="replaceIcon">Replace the NYT Games tab icon with my icon</label>
+  <p class="hint">Turning this off takes effect after you reload the NYT Games tab.</p>
+
+  <label><input type="checkbox" id="wakeSleepingTabs">Wake sleeping NYT Games tabs when the browser starts</label>
+  <p class="hint">Loads unloaded tabs (e.g. Zen essentials) in the background so the pass is redeemed
+  and the icon applies, without you clicking them.</p>
+
+  <label><input type="checkbox" id="autoWithoutGamesTab">Redeem automatically even when no NYT Games tab is open</label>
+  <p class="hint">Runs when the browser starts and checks every 10 minutes. The redeem page loads in a
+  background tab that is never switched to, so it never steals focus. Turn this off to only redeem when a NYT Games tab is open.</p>
+
+  <label><input type="checkbox" id="showStatusPopup">Show a "redeemed / not redeemed" popup at the bottom of the screen</label>
+  <p class="hint">Appears on the page you're looking at (not on browser pages like New Tab). The toolbar
+  badge shows the same state.</p>
+
+  <div id="saved">Saved</div>
+  <script src="compat.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
